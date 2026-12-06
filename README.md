@@ -2,9 +2,10 @@
 <p align="center"><b>Desarrollador web · Agentes de IA y automatizaciones · Chile 🇨🇱</b></p>
 
 <p align="center">
-  <a href="mailto:brunotoro.tec@gmail.com"><img src="https://img.shields.io/badge/Email-brunotoro.tec%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://www.linkedin.com/in/bruno-toro-carrasco-86b8b6175/"><img src="https://img.shields.io/badge/LinkedIn-Bruno%20Toro-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://instagram.com/trusttechcl"><img src="https://img.shields.io/badge/Instagram-trusttechcl-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://trusttechsolutions.cl"><img src="https://img.shields.io/badge/Sitio_web-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Sitio web"></a>
+  <a href="mailto:brunotoro.tec@gmail.com"><img src="https://img.shields.io/badge/Email-F97316?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/bruno-toro-carrasco-86b8b6175/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://instagram.com/trusttechcl"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
 
 ---
@@ -13,10 +14,10 @@
 
 Desarrollo sitios web, aplicaciones y **automatizaciones con IA** para empresas y proyectos reales: desde landing pages y tiendas online hasta paneles de gestión y agentes que se encargan del trabajo repetitivo. Me gusta construir productos rápidos, bien hechos y fáciles de mantener, y usar la IA donde de verdad ahorra tiempo.
 
-- 🛠️ Actualmente: construyendo soluciones web y de IA para clientes con **Trusttech**
-- 🤖 Me apasiona: agentes de IA, flujos automatizados e integraciones entre herramientas
-- 🎓 Formación: Ingeniería Civil Informática
-- 📫 ¿Tienes un proyecto en mente? Escríbeme a **brunotoro.tec@gmail.com**
+- Actualmente: construyendo soluciones web y de IA para clientes con **Trusttech**
+- Me apasiona: agentes de IA, flujos automatizados e integraciones entre herramientas
+- Formación: Ingeniería Civil Informática
+- ¿Tienes un proyecto en mente? Escríbeme a **brunotoro.tec@gmail.com**
 
 ### Desarrollo
 
@@ -40,6 +41,7 @@ Desarrollo sitios web, aplicaciones y **automatizaciones con IA** para empresas 
   <img src="https://cdn.simpleicons.org/shopify" height="36" alt="Shopify" title="Shopify" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/hostinger/673DE6/a78bfa" height="36" alt="Hostinger" title="Hostinger" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/vercel/000000/ffffff" height="36" alt="Vercel" title="Vercel" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/docker" height="36" alt="Docker" title="Docker" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/supabase" height="36" alt="Supabase" title="Supabase" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/figma" height="36" alt="Figma" title="Figma" />&nbsp;&nbsp;
 </p>
@@ -47,23 +49,15 @@ Desarrollo sitios web, aplicaciones y **automatizaciones con IA** para empresas 
 ### IA y automatizaciones
 
 <p align="left">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://unpkg.com/@lobehub/icons-static-png@2.13.0/dark/openai.png" /><img src="https://unpkg.com/@lobehub/icons-static-png@2.13.0/light/openai.png" height="36" alt="ChatGPT / OpenAI" title="ChatGPT / OpenAI" /></picture>&nbsp;&nbsp;
+  <img src="https://unpkg.com/@lobehub/icons-static-png@2.13.0/light/codex-color.png" height="36" alt="Codex" title="Codex" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/claude" height="36" alt="Claude" title="Claude" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/googlegemini" height="36" alt="Gemini" title="Gemini" />&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://unpkg.com/@lobehub/icons-static-png@2.13.0/dark/hermesagent.png" /><img src="https://unpkg.com/@lobehub/icons-static-png@2.13.0/light/hermesagent.png" height="36" alt="Hermes Agent" title="Hermes Agent" /></picture>&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/n8n" height="36" alt="n8n" title="n8n" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/make/6D00CC/c084fc" height="36" alt="Make" title="Make" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/zapier" height="36" alt="Zapier" title="Zapier" />&nbsp;&nbsp;
 </p>
-
-### Proyectos destacados
-
-| Proyecto | Descripción | Stack |
-|---|---|---|
-| [**Landing I-Codes**](https://github.com/Norwrongcl/Landing_I-Codes) | Landing page corporativa para I-Codes | TypeScript |
-| [**Padel Zenter**](https://github.com/Norwrongcl/padel-zenter-landing) | Landing premium para club de pádel en Viña del Mar, con SEO multi-ruta | Next.js · Tailwind · Framer Motion |
-| [**ContentHub (VcM EIC)**](https://github.com/Norwrongcl/vcmeic-app) | Panel de gestión de contenidos, eventos y tareas | TypeScript |
-| [**ADA-Informes**](https://github.com/Norwrongcl/ADA-Informes) | Informes de Análisis y Diseño de Algoritmos | Python · Jupyter |
-
-**Trabajo privado para clientes:** sitio para un estudio jurídico, tema a medida para tienda Shopify, portal web empresarial y plataforma de gestión de indicadores de impacto. *(Código privado; detalles a pedido.)*
 
 ---
 
